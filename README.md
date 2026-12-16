@@ -16,7 +16,7 @@ for the make.fun bounty
 python3 -P -s main.py
 ```
 
-Writes the recipe (412 characters) to `/output/entry.txt`.
+Writes the recipe (422 characters) to `/output/entry.txt`.
 Python standard library only; no network, no dependencies.
 
 ## License
